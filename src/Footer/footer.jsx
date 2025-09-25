@@ -1,4 +1,5 @@
 import React from "react";
+import { FaFacebook, FaTwitter, FaLinkedin, FaEnvelope } from "react-icons/fa";
 
 const Footer = () => {
   return (
@@ -7,7 +8,7 @@ const Footer = () => {
         <div>
           <h1 className="font-bold text-lg mb-3">CS — Ticket System</h1>
           <p className="text-sm leading-relaxed">
-          CS Ticket System helps businesses manage customer support requests
+            CS Ticket System helps businesses manage customer support requests
             efficiently. Track issues, assign tasks, and resolve tickets faster
             with a streamlined workflow designed for teams of all sizes.
           </p>
@@ -16,37 +17,45 @@ const Footer = () => {
         <div>
           <h6 className="footer-title mb-3">Company</h6>
           <ul className="space-y-2 text-sm">
-            <li className="link link-hover">About Us</li>
-            <li className="link link-hover">Our Mission</li>
-            <li className="link link-hover">Contact Sales</li>
+            <li>About Us</li>
+            <li>Our Mission</li>
+            <li>Contact Sales</li>
           </ul>
         </div>
 
         <div>
           <h6 className="footer-title mb-3">Services</h6>
           <ul className="space-y-2 text-sm">
-            <li className="link link-hover">Products & Services</li>
-            <li className="link link-hover">Customer Stories</li>
-            <li className="link link-hover">Download Apps</li>
+            <li>Products & Services</li>
+            <li>Customer Stories</li>
+            <li>Download Apps</li>
           </ul>
         </div>
 
         <div>
           <h6 className="footer-title mb-3">Information</h6>
           <ul className="space-y-2 text-sm">
-            <li className="link link-hover">Privacy Policy</li>
-            <li className="link link-hover">Terms & Conditions</li>
-            <li className="link link-hover">Join Us</li>
+            <li>Privacy Policy</li>
+            <li>Terms & Conditions</li>
+            <li>Join Us</li>
           </ul>
         </div>
 
         <div>
           <h6 className="footer-title mb-3">Social Links</h6>
           <ul className="space-y-2 text-sm">
-            <li className="link link-hover">@CS — Ticket System</li>
-            <li className="link link-hover">@CS — Ticket System</li>
-            <li className="link link-hover">@CS — Ticket System</li>
-            <li className="link link-hover">support@cst.com</li>
+            <li className="flex items-center gap-2">
+              <FaFacebook className="text-blue-600" /> @CS — Ticket System
+            </li>
+            <li className="flex items-center gap-2">
+              <FaTwitter className="text-sky-500" /> @CS — Ticket System
+            </li>
+            <li className="flex items-center gap-2">
+              <FaLinkedin className="text-blue-700" /> @CS — Ticket System
+            </li>
+            <li className="flex items-center gap-2">
+              <FaEnvelope className="text-red-500" /> support@cst.com
+            </li>
           </ul>
         </div>
       </div>
