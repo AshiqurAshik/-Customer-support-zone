@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "title": "Login issue",
+    "description": "User cannot log in with correct credentials.",
+    "customer": "Alice Johnson",
+    "priority": "High",
+    "status": "In-Progress",
+    "createdAt": "2025-09-24T10:15:00Z"
+  },
+  {
+    "id": 2,
+    "title": "Page not loading",
+    "description": "Dashboard page is taking too long to load.",
+    "customer": "Bob Smith",
+    "priority": "Medium",
+    "status": "Resolved",
+    "createdAt": "2025-09-23T14:30:00Z"
+  },
+  {
+    "id": 3,
+    "title": "Password reset",
+    "description": "User requests a password reset link.",
+    "customer": "Charlie Brown",
+    "priority": "Low",
+    "status": "In-Progress",
+    "createdAt": "2025-09-22T09:45:00Z"
+  },
+  {
+    "id": 4,
+    "title": "Error 500 on checkout",
+    "description": "Server returns 500 error during checkout.",
+    "customer": "David Lee",
+    "priority": "High",
+    "status": "In-Progress",
+    "createdAt": "2025-09-22T11:20:00Z"
+  },
+  {
+    "id": 5,
+    "title": "Unable to upload file",
+    "description": "File upload fails with unknown error.",
+    "customer": "Emily Clark",
+    "priority": "Medium",
+    "status": "Resolved",
+    "createdAt": "2025-09-21T16:00:00Z"
+  },
+  {
+    "id": 6,
+    "title": "Notification not received",
+    "description": "User does not get email notifications.",
+    "customer": "Frank Miller",
+    "priority": "Low",
+    "status": "Resolved",
+    "createdAt": "2025-09-20T13:30:00Z"
+  },
+  {
+    "id": 7,
+    "title": "Incorrect invoice amount",
+    "description": "Invoice amount differs from order total.",
+    "customer": "Grace Kim",
+    "priority": "High",
+    "status": "In-Progress",
+    "createdAt": "2025-09-20T09:00:00Z"
+  },
+  {
+    "id": 8,
+    "title": "Cannot download report",
+    "description": "Report download button does nothing when clicked.",
+    "customer": "Henry Adams",
+    "priority": "Medium",
+    "status": "Resolved",
+    "createdAt": "2025-09-19T12:45:00Z"
+  },
+  {
+    "id": 9,
+    "title": "Broken link on FAQ page",
+    "description": "Some FAQ links return 404 error.",
+    "customer": "Ivy Wilson",
+    "priority": "Low",
+    "status": "Resolved",
+    "createdAt": "2025-09-18T15:10:00Z"
+  },
+  {
+    "id": 10,
+    "title": "Slow search functionality",
+    "description": "Search results take too long to display.",
+    "customer": "Jack Taylor",
+    "priority": "Medium",
+    "status": "In-Progress",
+    "createdAt": "2025-09-18T10:25:00Z"
+  },
+  {
+    "id": 11,
+    "title": "Cannot change password",
+    "description": "Password change form returns validation error incorrectly.",
+    "customer": "Karen Thomas",
+    "priority": "High",
+    "status": "In-Progress",
+    "createdAt": "2025-09-17T14:50:00Z"
+  },
+  {
+    "id": 12,
+    "title": "Profile picture upload fails",
+    "description": "Users cannot upload profile pictures larger than 2MB.",
+    "customer": "Leo Martin",
+    "priority": "Low",
+    "status": "Resolved",
+    "createdAt": "2025-09-16T09:15:00Z"
+  }
+]
