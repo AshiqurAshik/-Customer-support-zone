@@ -1,9 +1,14 @@
-import React, { use, useState } from "react";
-import { toast } from "react-toastify";
+import React, { use, useState } from 'react';
+import { toast } from 'react-toastify';
 
-const Ticket = ({ ticketPromise, addTask, setAddTask, addResolve, setAddResolve }) => {
+const Ticket = ({
+  ticketPromise,
+  addTask,
+  setAddTask,
+  addResolve,
+  setAddResolve,
+}) => {
   const ticketData = use(ticketPromise);
-
 
   const [tickets, setTickets] = useState(ticketData);
 
@@ -11,15 +16,15 @@ const Ticket = ({ ticketPromise, addTask, setAddTask, addResolve, setAddResolve 
     setAddResolve((prev) => [...prev, task]);
     setAddTask((prev) => prev.filter((t) => t.id !== task.id));
 
-  
     setTickets((prev) => prev.filter((t) => t.id !== task.id));
 
-    toast("Task Resolved Successfully!!");
+    toast('Task Resolved Successfully!!');
   };
 
   const handleAdd = (ticket) => {
-    toast("Task Added Successfully!!");
+    toast('Task Added Successfully!!');
     setAddTask((prev) => [...prev, ticket]);
+    ticket.status = 'In-Progress';
   };
 
   return (
@@ -31,20 +36,22 @@ const Ticket = ({ ticketPromise, addTask, setAddTask, addResolve, setAddResolve 
             <div
               onClick={() => handleAdd(t)}
               key={t.id}
-              className="p-4 rounded-lg shadow bg-white hover:shadow-lg transition"
+              className="p-4 rounded-lg shadow bg-white hover:shadow-lg transition cursor-pointer h-[150px]"
             >
               <div className="flex justify-between items-start mb-2">
-                <h3 className="text-lg font-semibold text-gray-800">{t.title}</h3>
+                <h3 className="text-lg font-semibold text-gray-800">
+                  {t.title}
+                </h3>
                 <span
                   className={`text-sm font-medium px-2 py-1 rounded-full ${
-                    t.status === "In-Progress"
-                      ? "bg-yellow-100 text-yellow-700"
-                      : t.status === "Resolved"
-                      ? "bg-red-100 text-red-700"
-                      : "bg-gray-100 text-gray-700"
+                    t.status === 'In-Progress'
+                      ? 'bg-yellow-100 text-yellow-700'
+                      : t.status === 'Open'
+                      ? 'bg-green-100 text-green-700'
+                      : 'bg-gray-100 text-gray-700'
                   }`}
                 >
-                  {t.status}
+                  ● {t.status}
                 </span>
               </div>
               <p className="text-gray-600 mb-4">{t.description}</p>
@@ -52,11 +59,11 @@ const Ticket = ({ ticketPromise, addTask, setAddTask, addResolve, setAddResolve 
                 <p>#{t.id}</p>
                 <span
                   className={`px-2 py-1 rounded-full text-xs font-semibold ${
-                    t.priority === "HIGH"
-                      ? "bg-red-100 text-red-700"
-                      : t.priority === "MEDIUM"
-                      ? "bg-yellow-100 text-yellow-700"
-                      : "bg-green-100 text-green-700"
+                    t.priority === 'HIGH'
+                      ? 'bg-red-100 text-red-700'
+                      : t.priority === 'MEDIUM'
+                      ? 'bg-yellow-100 text-yellow-700'
+                      : 'bg-green-100 text-green-700'
                   }`}
                 >
                   {t.priority} PRIORITY

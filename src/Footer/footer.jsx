@@ -45,16 +45,16 @@ const Footer = () => {
           <h6 className="footer-title mb-3">Social Links</h6>
           <ul className="space-y-2 text-sm">
             <li className="flex items-center gap-2">
-              <FaFacebook className="text-blue-600" /> @CS — Ticket System
+              <FaFacebook  /> @CS — Ticket System
             </li>
             <li className="flex items-center gap-2">
-              <FaTwitter className="text-sky-500" /> @CS — Ticket System
+              <FaTwitter /> @CS — Ticket System
             </li>
             <li className="flex items-center gap-2">
-              <FaLinkedin className="text-blue-700" /> @CS — Ticket System
+              <FaLinkedin  /> @CS — Ticket System
             </li>
             <li className="flex items-center gap-2">
-              <FaEnvelope className="text-red-500" /> support@cst.com
+              <FaEnvelope className="text-gray-300" /> support@cst.com
             </li>
           </ul>
         </div>
