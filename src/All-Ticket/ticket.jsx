@@ -23,7 +23,10 @@ const Ticket = ({
 
   const handleAdd = (ticket) => {
     toast('Task Added Successfully!!');
-    setAddTask((prev) => [...prev, ticket]);
+    const newTasks = [...addTask, ticket]; 
+    if()
+setAddTask(newTasks);                  
+
     ticket.status = 'In-Progress';
   };
 
