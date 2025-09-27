@@ -24,7 +24,6 @@ const Ticket = ({
   const handleAdd = (ticket) => {
     toast('Task Added Successfully!!');
     const newTasks = [...addTask, ticket]; 
-    if()
 setAddTask(newTasks);                  
 
     ticket.status = 'In-Progress';
